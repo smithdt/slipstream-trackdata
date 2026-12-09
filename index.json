@@ -1,7 +1,7 @@
 {
   "format": "slipstream-satellite-index-v3",
   "schema_version": 3,
-  "version": "satellite-laguna-naip2024-20261118",
+  "version": "satellite-index-v3-winchester-20261209",
   "venues": [
     {
       "schema_version": 3,
@@ -1317,6 +1317,18 @@
       "sha256": "2da92c55f350ddab1b9ce192b5a24bb7349acdbb231ae48a07cd63895bf56327",
       "layouts": [
         481
+      ]
+    },
+    {
+      "schema_version": 3,
+      "physical_venue_key": "winchester-speedway",
+      "venue": "Winchester Speedway",
+      "version": "winchester-speedway-v3-50df0510dc98",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/winchester-speedway-v3-50df0510dc98/winchester-speedway.zip",
+      "size_bytes": 13561895,
+      "sha256": "95d967c2428f52d859787a3eb4b02d398277a747124fcc3fe56731d55db3253d",
+      "layouts": [
+        616
       ]
     },
     {
@@ -3197,6 +3209,14 @@
       "live_tiles": 910,
       "provider": "wi-dnr",
       "attribution": "Wisconsin DNR / WROC — Latest Leaf-Off Orthoimagery",
+      "hero3d": true
+    },
+    "616": {
+      "physical_venue_key": "winchester-speedway",
+      "corner_views": 0,
+      "live_tiles": 96,
+      "provider": "in-igio-p3500372s17-leaf-on",
+      "attribution": "Indiana Geographic Information Office (IGIO), enhanced leaf-on orthophotography.",
       "hero3d": true
     }
   }
