@@ -1,7 +1,7 @@
 {
   "format": "slipstream-satellite-index-v3",
   "schema_version": 3,
-  "version": "satellite-index-v3-bugatti-20261209",
+  "version": "satellite-index-v3-paul-ricard-20261209",
   "venues": [
     {
       "schema_version": 3,
@@ -912,6 +912,27 @@
       "sha256": "d66947d1b3fc515bde985c0c1e89e28cf1281d297c56f2e53dcac3b9c99f1253",
       "layouts": [
         12
+      ]
+    },
+    {
+      "schema_version": 3,
+      "physical_venue_key": "paul-ricard",
+      "venue": "Circuit Paul Ricard",
+      "version": "paul-ricard-v3-b441efe8ad16",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/paul-ricard-v3-b441efe8ad16/paul-ricard.zip",
+      "size_bytes": 214427574,
+      "sha256": "f47ad6a9f9c058ea644e12c1de9cf08417bdbbe3bd0c9498212047ceb8a8e484",
+      "layouts": [
+        606,
+        607,
+        608,
+        609,
+        610,
+        611,
+        612,
+        613,
+        614,
+        615
       ]
     },
     {
@@ -3218,6 +3239,86 @@
       "live_tiles": 1535,
       "provider": "ign-geoplateforme",
       "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0)",
+      "hero3d": true
+    },
+    "606": {
+      "physical_venue_key": "paul-ricard",
+      "corner_views": 0,
+      "live_tiles": 275,
+      "provider": "ign-geoplateforme",
+      "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0); source: IGN BD ORTHO Var 2023",
+      "hero3d": true
+    },
+    "607": {
+      "physical_venue_key": "paul-ricard",
+      "corner_views": 0,
+      "live_tiles": 273,
+      "provider": "ign-geoplateforme",
+      "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0); source: IGN BD ORTHO Var 2023",
+      "hero3d": true
+    },
+    "608": {
+      "physical_venue_key": "paul-ricard",
+      "corner_views": 0,
+      "live_tiles": 248,
+      "provider": "ign-geoplateforme",
+      "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0); source: IGN BD ORTHO Var 2023",
+      "hero3d": true
+    },
+    "609": {
+      "physical_venue_key": "paul-ricard",
+      "corner_views": 0,
+      "live_tiles": 269,
+      "provider": "ign-geoplateforme",
+      "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0); source: IGN BD ORTHO Var 2023",
+      "hero3d": true
+    },
+    "610": {
+      "physical_venue_key": "paul-ricard",
+      "corner_views": 0,
+      "live_tiles": 275,
+      "provider": "ign-geoplateforme",
+      "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0); source: IGN BD ORTHO Var 2023",
+      "hero3d": true
+    },
+    "611": {
+      "physical_venue_key": "paul-ricard",
+      "corner_views": 0,
+      "live_tiles": 187,
+      "provider": "ign-geoplateforme",
+      "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0); source: IGN BD ORTHO Var 2023",
+      "hero3d": true
+    },
+    "612": {
+      "physical_venue_key": "paul-ricard",
+      "corner_views": 0,
+      "live_tiles": 189,
+      "provider": "ign-geoplateforme",
+      "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0); source: IGN BD ORTHO Var 2023",
+      "hero3d": true
+    },
+    "613": {
+      "physical_venue_key": "paul-ricard",
+      "corner_views": 0,
+      "live_tiles": 184,
+      "provider": "ign-geoplateforme",
+      "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0); source: IGN BD ORTHO Var 2023",
+      "hero3d": true
+    },
+    "614": {
+      "physical_venue_key": "paul-ricard",
+      "corner_views": 0,
+      "live_tiles": 80,
+      "provider": "ign-geoplateforme",
+      "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0); source: IGN BD ORTHO Var 2023",
+      "hero3d": true
+    },
+    "615": {
+      "physical_venue_key": "paul-ricard",
+      "corner_views": 0,
+      "live_tiles": 54,
+      "provider": "ign-geoplateforme",
+      "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0); source: IGN BD ORTHO Var 2023",
       "hero3d": true
     },
     "616": {
