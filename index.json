@@ -1,7 +1,7 @@
 {
   "format": "slipstream-satellite-index-v3",
   "schema_version": 3,
-  "version": "satellite-index-v3-winchester-20261209",
+  "version": "satellite-index-v3-bugatti-20261209",
   "venues": [
     {
       "schema_version": 3,
@@ -493,13 +493,14 @@
       "schema_version": 3,
       "physical_venue_key": "le-mans",
       "venue": "Circuit des 24 Heures du Mans",
-      "version": "le-mans-v3-9dfd8b52875f",
-      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/le-mans-v3-9dfd8b52875f/le-mans.zip",
-      "size_bytes": 62797705,
-      "sha256": "a488985217679db29423159c2ab634d4f55e7c6f391f8e0593a4052f873c141f",
+      "version": "le-mans-v3-2d4150dec7b4",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/le-mans-v3-2d4150dec7b4/le-mans.zip",
+      "size_bytes": 69112497,
+      "sha256": "69a5464a2ed399c8fedd8f4351ec79884f419bdfb3f5691149c202081558148f",
       "layouts": [
         268,
-        269
+        269,
+        605
       ]
     },
     {
@@ -2174,7 +2175,7 @@
     "268": {
       "physical_venue_key": "le-mans",
       "corner_views": 33,
-      "live_tiles": 1380,
+      "live_tiles": 1535,
       "provider": "ign-geoplateforme",
       "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0)",
       "hero3d": true
@@ -2182,7 +2183,7 @@
     "269": {
       "physical_venue_key": "le-mans",
       "corner_views": 33,
-      "live_tiles": 1380,
+      "live_tiles": 1535,
       "provider": "ign-geoplateforme",
       "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0)",
       "hero3d": true
@@ -3209,6 +3210,14 @@
       "live_tiles": 910,
       "provider": "wi-dnr",
       "attribution": "Wisconsin DNR / WROC — Latest Leaf-Off Orthoimagery",
+      "hero3d": true
+    },
+    "605": {
+      "physical_venue_key": "le-mans",
+      "corner_views": 0,
+      "live_tiles": 1535,
+      "provider": "ign-geoplateforme",
+      "attribution": "© IGN — Géoplateforme (Licence Ouverte / Etalab 2.0)",
       "hero3d": true
     },
     "616": {
