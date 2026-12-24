@@ -1,7 +1,7 @@
 {
   "format": "slipstream-satellite-index-v3",
   "schema_version": 3,
-  "version": "satellite-index-v3-oulton-park-20261223",
+  "version": "satellite-index-v3-oran-park-20261223",
   "venues": [
     {
       "schema_version": 3,
@@ -846,10 +846,10 @@
       "schema_version": 3,
       "physical_venue_key": "oran-park",
       "venue": "Oran Park Raceway",
-      "version": "oran-park-v3-e4c92a3541e9",
-      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/oran-park-v3-e4c92a3541e9/oran-park.zip",
-      "size_bytes": 74375338,
-      "sha256": "dcf445e64bbd0aa25d67fcce3094470abf05be57da94c0eca7a7941827533327",
+      "version": "oran-park-v3-16016aac6f93",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/oran-park-v3-16016aac6f93/oran-park.zip",
+      "size_bytes": 74375202,
+      "sha256": "cfbec1a68cafe4d306413041d2169243284bf933a76ace7b9bea636674579333",
       "layouts": [
         202,
         207,
