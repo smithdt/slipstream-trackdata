@@ -1,7 +1,7 @@
 {
   "format": "slipstream-satellite-index-v3",
   "schema_version": 3,
-  "version": "satellite-index-v3-oran-park-20261223",
+  "version": "satellite-index-v3-cadwell-park-20261223",
   "venues": [
     {
       "schema_version": 3,
@@ -95,10 +95,10 @@
       "schema_version": 3,
       "physical_venue_key": "cadwell-park",
       "venue": "Cadwell Park Circuit",
-      "version": "cadwell-park-v3-1321b54df392",
-      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/cadwell-park-v3-1321b54df392/cadwell-park.zip",
-      "size_bytes": 1849008,
-      "sha256": "7ba00110131c4dd0ea956102a4ce952899b6162145daf33feb39fb94f01e085e",
+      "version": "cadwell-park-v3-da4987da6b5b",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/cadwell-park-v3-da4987da6b5b/cadwell-park.zip",
+      "size_bytes": 64317211,
+      "sha256": "11922c84ff0579e62af45f684ab8a5083c33abb91dafb4a8867ba67a3f5c86e7",
       "layouts": [
         527
       ]
@@ -2975,7 +2975,7 @@
     "527": {
       "physical_venue_key": "cadwell-park",
       "corner_views": 18,
-      "live_tiles": 21,
+      "live_tiles": 42,
       "provider": "ea-lidar-osm",
       "attribution": "(c) Environment Agency copyright and/or database right 2019 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
       "hero3d": true
