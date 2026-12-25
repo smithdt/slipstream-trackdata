@@ -1,7 +1,7 @@
 {
   "format": "slipstream-satellite-index-v3",
   "schema_version": 3,
-  "version": "satellite-index-v3-uk-lidar-20261225",
+  "version": "satellite-index-v3-uk-fits-20261225",
   "venues": [
     {
       "schema_version": 3,
@@ -69,10 +69,10 @@
       "schema_version": 3,
       "physical_venue_key": "brands-hatch",
       "venue": "Brands Hatch Circuit",
-      "version": "brands-hatch-v3-3815d1af74ac",
-      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/brands-hatch-v3-3815d1af74ac/brands-hatch.zip",
-      "size_bytes": 3880655,
-      "sha256": "8c7078137f54e57792d97649bf9e547c115381dd6792484e33e5651c4a9cf223",
+      "version": "brands-hatch-v3-754f01dbcb20",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/brands-hatch-v3-754f01dbcb20/brands-hatch.zip",
+      "size_bytes": 91553259,
+      "sha256": "d37b51c6ea92b59991aa6cbb2fb4cb460bb265e51c9f86130a945bda9d8747c7",
       "layouts": [
         145,
         146
@@ -95,12 +95,13 @@
       "schema_version": 3,
       "physical_venue_key": "cadwell-park",
       "venue": "Cadwell Park Circuit",
-      "version": "cadwell-park-v3-dfae40e87bda",
-      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/cadwell-park-v3-dfae40e87bda/cadwell-park.zip",
-      "size_bytes": 64259818,
-      "sha256": "086f027e9a622034903ddfa577f9c296bff4cd3a9ce13bc6e67487a7e3d817f8",
+      "version": "cadwell-park-v3-90ca3e53a31c",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/cadwell-park-v3-90ca3e53a31c/cadwell-park.zip",
+      "size_bytes": 64264332,
+      "sha256": "31dfd756427193b528a174e546e40388af790fd51827221eb5047fcffa120568",
       "layouts": [
-        527
+        527,
+        529
       ]
     },
     {
@@ -231,10 +232,10 @@
       "schema_version": 3,
       "physical_venue_key": "donington-park",
       "venue": "Donington Park Racing Circuit",
-      "version": "donington-park-v3-5be00703e3e2",
-      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/donington-park-v3-5be00703e3e2/donington-park.zip",
-      "size_bytes": 3864570,
-      "sha256": "5e95097a52952ffff70db930cb6c57e1e67df41153eaff94813278c2816dce19",
+      "version": "donington-park-v3-b94f4dcffab6",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/donington-park-v3-b94f4dcffab6/donington-park.zip",
+      "size_bytes": 123593251,
+      "sha256": "00d2720230d71dcadaf4b210822912c801c242afbbaa7b515b3389407b1292a1",
       "layouts": [
         233,
         234
@@ -432,12 +433,13 @@
       "schema_version": 3,
       "physical_venue_key": "knockhill",
       "venue": "Knockhill Racing Circuit",
-      "version": "knockhill-v3-fe59dcf3ba71",
-      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/knockhill-v3-fe59dcf3ba71/knockhill.zip",
-      "size_bytes": 37098789,
-      "sha256": "71e755ac760b35f29e0d1c33f25bac22a9b58e736f0741b134b9f77f5d4cff67",
+      "version": "knockhill-v3-733f1afca85b",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/knockhill-v3-733f1afca85b/knockhill.zip",
+      "size_bytes": 37102037,
+      "sha256": "f61074373ef1bc4afe530d72e42468c0416c393f11b48939ce2e9bb7724b5f31",
       "layouts": [
-        423
+        423,
+        424
       ]
     },
     {
@@ -1088,10 +1090,10 @@
       "schema_version": 3,
       "physical_venue_key": "snetterton",
       "venue": "Snetterton Circuit",
-      "version": "snetterton-v3-23b3158e747f",
-      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/snetterton-v3-23b3158e747f/snetterton.zip",
-      "size_bytes": 1694524,
-      "sha256": "8447766340ddf491e7e26e066f9ccdb089a7be457fe0262d4d14dda8411f7013",
+      "version": "snetterton-v3-ddd2114a2e07",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/snetterton-v3-ddd2114a2e07/snetterton.zip",
+      "size_bytes": 48335137,
+      "sha256": "ef1e27d23824621b266d74980143b896e8754f03a5075bfd9cd7de078fd08876",
       "layouts": [
         297,
         298,
@@ -1671,17 +1673,17 @@
     "145": {
       "physical_venue_key": "brands-hatch",
       "corner_views": 9,
-      "live_tiles": 22,
+      "live_tiles": 42,
       "provider": "ea-lidar-osm",
-      "attribution": "(c) Environment Agency copyright and/or database right 2019 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
+      "attribution": "(c) Environment Agency copyright and/or database right 2018, 2019 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
       "hero3d": true
     },
     "146": {
       "physical_venue_key": "brands-hatch",
       "corner_views": 5,
-      "live_tiles": 12,
+      "live_tiles": 20,
       "provider": "ea-lidar-osm",
-      "attribution": "(c) Environment Agency copyright and/or database right 2019 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
+      "attribution": "(c) Environment Agency copyright and/or database right 2018, 2019 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
       "hero3d": true
     },
     "147": {
@@ -2087,17 +2089,17 @@
     "233": {
       "physical_venue_key": "donington-park",
       "corner_views": 12,
-      "live_tiles": 26,
+      "live_tiles": 45,
       "provider": "ea-lidar-osm",
-      "attribution": "(c) Environment Agency copyright and/or database right 2019 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
+      "attribution": "(c) Environment Agency copyright and/or database right 2019, 2022 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
       "hero3d": true
     },
     "234": {
       "physical_venue_key": "donington-park",
       "corner_views": 10,
-      "live_tiles": 26,
+      "live_tiles": 45,
       "provider": "ea-lidar-osm",
-      "attribution": "(c) Environment Agency copyright and/or database right 2019 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
+      "attribution": "(c) Environment Agency copyright and/or database right 2019, 2022 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
       "hero3d": true
     },
     "238": {
@@ -2255,25 +2257,25 @@
     "297": {
       "physical_venue_key": "snetterton",
       "corner_views": 13,
-      "live_tiles": 22,
+      "live_tiles": 32,
       "provider": "ea-lidar-osm",
-      "attribution": "(c) Environment Agency copyright and/or database right 2019 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
+      "attribution": "(c) Environment Agency copyright and/or database right 2018, 2019, 2021 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
       "hero3d": true
     },
     "298": {
       "physical_venue_key": "snetterton",
       "corner_views": 13,
-      "live_tiles": 22,
+      "live_tiles": 32,
       "provider": "ea-lidar-osm",
-      "attribution": "(c) Environment Agency copyright and/or database right 2019 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
+      "attribution": "(c) Environment Agency copyright and/or database right 2018, 2019, 2021 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
       "hero3d": true
     },
     "299": {
       "physical_venue_key": "snetterton",
       "corner_views": 13,
-      "live_tiles": 22,
+      "live_tiles": 32,
       "provider": "ea-lidar-osm",
-      "attribution": "(c) Environment Agency copyright and/or database right 2019 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
+      "attribution": "(c) Environment Agency copyright and/or database right 2018, 2019, 2021 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
       "hero3d": true
     },
     "319": {
@@ -2535,6 +2537,14 @@
     "423": {
       "physical_venue_key": "knockhill",
       "corner_views": 9,
+      "live_tiles": 24,
+      "provider": "srsp-lidar-osm",
+      "attribution": "(c) Scottish Government / Scottish Remote Sensing Portal (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
+      "hero3d": true
+    },
+    "424": {
+      "physical_venue_key": "knockhill",
+      "corner_views": 0,
       "live_tiles": 24,
       "provider": "srsp-lidar-osm",
       "attribution": "(c) Scottish Government / Scottish Remote Sensing Portal (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
@@ -2975,6 +2985,14 @@
     "527": {
       "physical_venue_key": "cadwell-park",
       "corner_views": 18,
+      "live_tiles": 42,
+      "provider": "ea-lidar-osm",
+      "attribution": "(c) Environment Agency copyright and/or database right 2019 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
+      "hero3d": true
+    },
+    "529": {
+      "physical_venue_key": "cadwell-park",
+      "corner_views": 0,
       "live_tiles": 42,
       "provider": "ea-lidar-osm",
       "attribution": "(c) Environment Agency copyright and/or database right 2019 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
