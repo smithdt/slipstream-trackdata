@@ -1,7 +1,7 @@
 {
   "format": "slipstream-satellite-index-v3",
   "schema_version": 3,
-  "version": "satellite-index-v3-cadwell-park-20261223",
+  "version": "satellite-index-v3-uk-lidar-20261225",
   "venues": [
     {
       "schema_version": 3,
@@ -95,10 +95,10 @@
       "schema_version": 3,
       "physical_venue_key": "cadwell-park",
       "venue": "Cadwell Park Circuit",
-      "version": "cadwell-park-v3-da4987da6b5b",
-      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/cadwell-park-v3-da4987da6b5b/cadwell-park.zip",
-      "size_bytes": 64317211,
-      "sha256": "11922c84ff0579e62af45f684ab8a5083c33abb91dafb4a8867ba67a3f5c86e7",
+      "version": "cadwell-park-v3-dfae40e87bda",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/cadwell-park-v3-dfae40e87bda/cadwell-park.zip",
+      "size_bytes": 64259818,
+      "sha256": "086f027e9a622034903ddfa577f9c296bff4cd3a9ce13bc6e67487a7e3d817f8",
       "layouts": [
         527
       ]
@@ -432,10 +432,10 @@
       "schema_version": 3,
       "physical_venue_key": "knockhill",
       "venue": "Knockhill Racing Circuit",
-      "version": "knockhill-v3-105bb7ea0216",
-      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/knockhill-v3-105bb7ea0216/knockhill.zip",
-      "size_bytes": 1369095,
-      "sha256": "9327238b7047a587f295f3ba2765763637f8319660f50f18be7b07072068c852",
+      "version": "knockhill-v3-fe59dcf3ba71",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/knockhill-v3-fe59dcf3ba71/knockhill.zip",
+      "size_bytes": 37098789,
+      "sha256": "71e755ac760b35f29e0d1c33f25bac22a9b58e736f0741b134b9f77f5d4cff67",
       "layouts": [
         423
       ]
@@ -1263,10 +1263,10 @@
       "schema_version": 3,
       "physical_venue_key": "thruxton",
       "venue": "Thruxton Circuit",
-      "version": "thruxton-v3-861a7b9fe6e7",
-      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/thruxton-v3-861a7b9fe6e7/thruxton.zip",
-      "size_bytes": 10152281,
-      "sha256": "f46749cdadeb9b755fd79ed4d77092ee42654936478be2869d916bc069e37ef8",
+      "version": "thruxton-v3-df32b9a95e18",
+      "asset": "https://github.com/smithdt/slipstream-trackdata/releases/download/thruxton-v3-df32b9a95e18/thruxton.zip",
+      "size_bytes": 84828030,
+      "sha256": "79b1bce2ec5e6eb0ecc50acfc48227c71c948eed6723a719c42666fa3365e930",
       "layouts": [
         532
       ]
@@ -2535,10 +2535,10 @@
     "423": {
       "physical_venue_key": "knockhill",
       "corner_views": 9,
-      "live_tiles": 0,
+      "live_tiles": 24,
       "provider": "srsp-lidar-osm",
       "attribution": "(c) Scottish Government / Scottish Remote Sensing Portal (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
-      "hero3d": false
+      "hero3d": true
     },
     "432": {
       "physical_venue_key": "watkins-glen",
@@ -2983,9 +2983,9 @@
     "532": {
       "physical_venue_key": "thruxton",
       "corner_views": 12,
-      "live_tiles": 176,
+      "live_tiles": 48,
       "provider": "ea-vap-lidar-fill",
-      "attribution": "© Environment Agency copyright and/or database right 2014, 2021. Open Government Licence v3.0. LIDAR-derived fill by Slipstream Live.",
+      "attribution": "(c) Environment Agency copyright and/or database right 2014, 2021 (OGL v3.0); (c) OpenStreetMap contributors (ODbL)",
       "hero3d": true
     },
     "536": {
